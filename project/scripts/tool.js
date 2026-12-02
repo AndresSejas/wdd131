@@ -1,4 +1,4 @@
-// --- Tool 1 Password Strength Checker---
+//Tool 1 Password Strength Checker
 const passwordInput = document.querySelector("#password-input");
 const strengthText = document.querySelector("#strength-text span");
 const lengthCheck = document.querySelector("#length-check");
@@ -14,7 +14,6 @@ passwordInput.addEventListener("input", (e) => {
     const hasNumber = /[0-9]/.test(password);
     const hasSpecial = /[^A-Za-z0-9]/.test(password);
 
-    // Actualizar clases visuales de los criterios
     updateCriterion(lengthCheck, isLengthValid);
     updateCriterion(upperCheck, hasUpper);
     updateCriterion(numberCheck, hasNumber);
@@ -52,7 +51,7 @@ function updateCriterion(element, isValid) {
 }
 
 
-// --- Tool 2 Secure Password Generator ---
+//Tool 2 Secure Password Generator
 const generateBtn = document.querySelector("#generate-btn");
 const generatedPasswordInput = document.querySelector("#generated-password");
 const copyBtn = document.querySelector("#copy-btn");

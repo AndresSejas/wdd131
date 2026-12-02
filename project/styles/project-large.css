@@ -35,7 +35,7 @@ header li a:hover {
     color: var(--primary-color);
 }
 
-/* Main / Hero Section */
+/* Main */
 main {
     max-width: 1100px;
     margin: 40px auto;
@@ -91,7 +91,7 @@ main {
     transform: translateY(-2px);
 }
 
-/* Article / Cards Section */
+/* Article */
 article {
     width: 100%;
     display: flex;

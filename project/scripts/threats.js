@@ -103,7 +103,7 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 
 // Display cards function
 function displayThreats(threatsList) {
-    container.innerHTML = ""; // Cleaning container
+    container.innerHTML = ""; 
     
     threatsList.forEach(threat => {
         const cardHTML = `
@@ -126,7 +126,6 @@ displayThreats(threatsData);
 // Event listener for all types buttons
 filterButtons.forEach(button => {
     button.addEventListener("click", (e) => {
-        // Change the class
         filterButtons.forEach(btn => btn.classList.remove("active"));
         e.target.classList.add("active");
 
@@ -141,7 +140,7 @@ filterButtons.forEach(button => {
     });
 });
 
-// --- FORM AND LOCALSTORAGE ---
+//FORM AND LOCALSTORAGE
 const threatForm = document.querySelector("#threat-form");
 const queryCounterDisplay = document.querySelector("#query-counter");
 const securityBadgeDisplay = document.querySelector("#security-badge span");
