@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathSecureWay</title>
+
+    <meta name="description" content="PathSecureWay interactive cybersecurity guide and digital hygiene resources for everyday users.">
+    <meta name="author" content="Andres Sejas">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css">
+
+    <script src="scripts/index.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="images/logo.webp" alt="a padlock with a shield and circuitry" width="100" height="100" loading="lazy"/>
+            <div class="title">
+                <p>Cybersecurity Guide</p>
+                <h1>PathSecureWay</h1>
+            </div>
+        </div>
+        <a id="menu" href="#" aria-label="open menu"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="threat.html">Threats</a></li>
+                <li><a href="tool.html">Tool</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hero">
+            <div class="hero-title">
+                <h2>SECURE YOUR DIGITAL LIFE</h2>
+                <p>Learn Essential Digital Hygiene</p>
+                <button>GET STARTED</button>
+            </div>
+            <picture>
+                <source media="(min-width: 768px)" srcset="images/cybersecurity.webp">
+                <img src="images/cybersecurity-small.webp" alt="logos and simbols of cybersecurity" loading="lazy" width="500">
+            </picture>
+        </div>
+        <article>
+            <figure id="figthreats">
+                <figcaption>
+                    <h3>PHISHING</h3>
+                    <p>Recognize Threats</p>
+                </figcaption>
+                <img src="images/phishing.webp" alt="Phishing threat concept illustration" loading="lazy" width="200">
+            </figure>
+            <figure id="figtool">
+                <figcaption>
+                    <h3>PUBLIC WI-FI</h3>
+                    <p>Stay Safe Online</p>
+                </figcaption>
+                <img src="images/public-wifi.webp" alt="Public Wi-Fi security symbol" loading="lazy" width="200">
+            </figure>
+            <figure id="fig">
+                <figcaption>
+                    <h3>PASSWORDS</h3>
+                    <p>Create Strong Passwords</p>
+                </figcaption>
+                <img src="images/password-secure.webp" alt="Secure password padlock icon" loading="lazy" width="200">
+            </figure>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; <span id="currentyear"></span> PathSecureWay Bolivia</p>
+        <p><a href="index.html">Home</a> | <a href="threat.html">Threats</a> | <a href="references.html">References</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathSecureWay - Cybersecurity Threats</title>
+
+    <meta name="description" content="Explore 16 common cybersecurity threats and vulnerabilities with short descriptions and categorization.">
+    <meta name="author" content="Andres Sejas">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css" media="screen and (min-width: 755px)">
+    <link rel="stylesheet" href="styles/threats.css">
+
+    <script src="scripts/threats.js" defer></script>
+    <script src="scripts/index.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="images/logo.webp" alt="a padlock with a shield and circuitry" width="100" height="100" loading="lazy"/>
+            <div class="title">
+                <p>Cybersecurity Guide</p>
+                <h1>PathSecureWay</h1>
+            </div>
+        </div>
+        <a id="menu" href="#" aria-label="open menu"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="threat.html">Threats</a></li>
+                <li><a href="tool.html">Tool</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Threats title -->
+    <main class="threats-main">
+        <section class="threats-header">
+            <h2>Cybersecurity Threats & Vulnerabilities</h2>
+            <p>Explore our comprehensive list of 16 major digital threats. Filter or sort them by category to understand how they work.</p>
+            
+            <!-- Filter buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Network">Network</button>
+                <button class="filter-btn" data-filter="Application">Application</button>
+                <button class="filter-btn" data-filter="Social Engineering">Social Eng.</button>
+                <button class="filter-btn" data-filter="Malware">Malware</button>
+            </div>
+        </section>
+
+        <!-- Dynamic Cards -->
+        <section id="threats-container" class="threats-grid">
+        </section>
+
+        <!-- Form consults section -->
+        <section class="consultation-section">
+            <h2>Ask About a Specific Threat</h2>
+            <p>Have questions about a specific vulnerability or how to secure your accounts? Send us your query below!</p>
+            
+            <form id="threat-form" class="threat-form">
+                <label for="user-name">Your Name:</label>
+                <input type="text" id="user-name" name="userName" required placeholder="Enter your name">
+
+                <label for="user-query">Your Question / Threat Concern:</label>
+                <textarea id="user-query" name="userQuery" rows="4" required placeholder="How can I prevent phishing attacks on my email?"></textarea>
+
+                <button type="submit" class="submit-btn">Submit Question</button>
+            </form>
+
+            <!-- Dynamic container with localStorage -->
+            <div id="user-stats" class="user-stats-card">
+                <h3>Your Security Profile</h3>
+                <p id="query-counter">Total questions asked: 0</p>
+                <p id="security-badge">Security Status: <span>Novice in Training</span></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> PathSecureWay Bolivia</p>
+        <p><a href="index.html">Home</a> | <a href="threat.html">Threats</a> | <a href="references.html">References</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>

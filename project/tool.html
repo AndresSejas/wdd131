@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathSecureWay - Cybersecurity Tool</title>
+
+    <meta name="description" content="Interactive cybersecurity tool to check password strength and generate secure credentials.">
+    <meta name="author" content="Andres Sejas">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="stylesheet" href="styles/project-large.css" media="screen and (min-width: 755px)">
+    <link rel="stylesheet" href="styles/tool.css">
+
+    <script src="scripts/tool.js" defer></script>
+    <script src="scripts/index.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-title">
+            <img src="images/logo.webp" alt="a padlock with a shield and circuitry" width="100" height="100" loading="lazy"/>
+            <div class="title">
+                <p>Cybersecurity Guide</p>
+                <h1>PathSecureWay</h1>
+            </div>
+        </div>
+        <a id="menu" href="#" aria-label="open menu"></a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="threat.html">Threats</a></li>
+                <li><a href="tool.html">Tool</a></li>
+                <li><a href="references.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tool-main">
+        <section class="tool-header">
+            <h2>Interactive Security Tools</h2>
+            <p>Use our professional utilities to test how secure your passwords are or instantly generate uncrackable credentials for your accounts.</p>
+        </section>
+
+        <div class="tool-container">
+            
+            <div class="tool-box">
+                <h3>Password Strength Checker</h3>
+                <p>Type any password below to analyze its security level in real time based on length, numbers, and symbols.</p>
+                
+                <div class="input-group">
+                    <label for="password-input">Enter Password:</label>
+                    <input type="text" id="password-input" placeholder="Type a password to test...">
+                </div>
+
+                <div id="strength-result" class="strength-card">
+                    <p id="strength-text">Strength: <span>Not provided</span></p>
+                    <ul id="password-criteria" class="criteria-list">
+                        <li id="length-check" class="invalid">At least 8 characters</li>
+                        <li id="upper-check" class="invalid">Includes uppercase letter</li>
+                        <li id="number-check" class="invalid">Includes a number</li>
+                        <li id="special-check" class="invalid">Includes a special character</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Generator of robust password -->
+            <div class="tool-box">
+                <h3>Secure Password Generator</h3>
+                <p>Do you need a robust password? Generate a randomized, highly secure cryptographic password instantly.</p>
+                
+                <div class="generator-output">
+                    <input type="text" id="generated-password" readonly placeholder="Click generate below">
+                    <button id="copy-btn" class="secondary-btn">Copy</button>
+                </div>
+
+                <button id="generate-btn" class="submit-btn">Generate Strong Password</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> PathSecureWay Bolivia</p>
+        <p><a href="index.html">Home</a> | <a href="threat.html">Threats</a> | <a href="references.html">References</a></p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+</html>
