@@ -27,7 +27,7 @@ h1, h2, h3{
     color: var(--primary-color);
 }
 
-/* Header */
+/*Header*/
 header{
     background-color: var(--primary-color);
     display: flex;
@@ -108,7 +108,7 @@ nav.show ul li,
 #menu.show::before{
     content: "X";
 }
-/* Main */
+/*Main*/
 
 main{
     text-align: center;
@@ -199,7 +199,7 @@ figcaption h3, figcaption p{
 
 
 
-/* Footer */
+/*Footer*/
 footer {
     background-color: var(--primary-color);
     color: var(--card-bg);
